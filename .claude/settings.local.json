@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -rn \"legacy\" \"/c/Users/andre/AppData/Local/Pub/Cache/hosted/pub.dev/riverpod-3.3.2/lib/riverpod.dart\" \"/c/Users/andre/AppData/Local/Pub/Cache/hosted/pub.dev/flutter_riverpod-3.3.2/lib/flutter_riverpod.dart\" 2>/dev/null)",
+      "Bash(flutter analyze *)",
+      "Bash(powershell -Command \"Get-Process -Name dart -ErrorAction SilentlyContinue | Select-Object Id\")",
+      "PowerShell(Get-NetTCPConnection -LocalPort 8765 -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Process -Id 23104)",
+      "PowerShell(Stop-Process -Id 23104 -Force -Confirm:$false)",
+      "Read(//c/Users/andre/AppData/Local/Temp/claude/C--Users-andre-StudioProjects-pry-firebase-bdd1/9a3032c8-f0c8-411d-a67a-81cfacf17c08/scratchpad/**)",
+      "Bash(powershell -Command \"Get-Process -Name dart,dartvm -ErrorAction SilentlyContinue | Select-Object Id,ProcessName\")",
+      "PowerShell(Stop-Process -Id 33644 -Force -Confirm:$false)",
+      "PowerShell(\"done\")"
+    ]
+  }
+}
